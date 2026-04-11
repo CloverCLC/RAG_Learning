@@ -1001,6 +1001,15 @@ wheels = [
 ]
 
 [[package]]
+name = "json-repair"
+version = "0.59.2"
+source = { registry = "https://pypi.tuna.tsinghua.edu.cn/simple" }
+sdist = { url = "https://pypi.tuna.tsinghua.edu.cn/packages/ed/cb/a49f1661737a78098ce33668350590c981a4163055bc9a01e0cc688d896a/json_repair-0.59.2.tar.gz", hash = "sha256:1d8abb2fa94c4035a66ef9892ea3785dace8dcf09c583e6de781cfd31b278b3d", size = 48341, upload-time = "2026-04-11T15:55:41.145Z" }
+wheels = [
+    { url = "https://pypi.tuna.tsinghua.edu.cn/packages/e1/03/7afcecb4242d93b684708b47fb014abdc1922a01b38c0e30f1117ae74a83/json_repair-0.59.2-py3-none-any.whl", hash = "sha256:6ca6238519c24f671bcb05d1f38a0d6a452bb4ca5af82137595c5c2f1a0fb785", size = 46918, upload-time = "2026-04-11T15:55:39.817Z" },
+]
+
+[[package]]
 name = "jsonschema"
 version = "4.26.0"
 source = { registry = "https://pypi.tuna.tsinghua.edu.cn/simple" }
@@ -2194,6 +2203,7 @@ source = { virtual = "." }
 dependencies = [
     { name = "chromadb" },
     { name = "dashscope" },
+    { name = "json-repair" },
     { name = "ollama" },
     { name = "openai" },
     { name = "python-dotenv" },
@@ -2205,6 +2215,7 @@ dependencies = [
 requires-dist = [
     { name = "chromadb", specifier = ">=1.5.5" },
     { name = "dashscope", specifier = ">=1.25.15" },
+    { name = "json-repair", specifier = ">=0.59.2" },
     { name = "ollama", specifier = ">=0.6.1" },
     { name = "openai", specifier = ">=2.30.0" },
     { name = "python-dotenv", specifier = ">=1.2.2" },
