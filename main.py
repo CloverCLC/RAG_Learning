@@ -100,4 +100,4 @@ def run_agent(model: str, user_content: str,enable_thinking:bool):
     
 
 if __name__ == "__main__":
-    run_agent("qwen3.5-plus","john yu是谁",False)
+    run_agent("qwen3.5-plus","john yu 是谁",False)
